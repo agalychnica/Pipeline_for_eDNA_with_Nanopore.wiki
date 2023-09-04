@@ -63,13 +63,15 @@ kraken2-build --add-to-library /path_to_fasta_file/my_COI_sequences.fasta --db /
 
 This will all keep adding to the database, it won't overwrite it. When we are happy we have all the sequences, we can proceed to build.
 
-## Option 1: Build database from all sequences downloaded from Genbank. Note: Although this is the optimal way, this option is very very hard to complete when having hundreds/thousands of sequences with large sequence length variation. After allowing for sufficient memory and time, the program got stuck for me. I had over 600,000 sequences and even after clustering these by similarity and re-running a smaller subset of 400,000, it still had problems completing. It's a common problem, there have been many discussions about this in forums.
+## Option 1: 
+Build database from all sequences downloaded from Genbank. Note: Although this is the optimal way, this option is very very hard to complete when having hundreds/thousands of sequences with large sequence length variation. After allowing for sufficient memory and time, the program got stuck for me. I had over 600,000 sequences and even after clustering these by similarity and re-running a smaller subset of 400,000, it still had problems completing. It's a common problem, there have been many discussions about this in forums.
 
 ```
 kraken2-build --build --db /path_to_database/db_folder --threads 10
 ```
 
-## Option 2: Fast build. Build database from subsample of sequences. Note: This option completed very quickly, but downside is it only does it on a subsample of sequences, so some samples may be absent from final database. Use this if the first option doesn't work.
+## Option 2: 
+Fast build. Build database from subsample of sequences. Note: This option completed very quickly, but downside is it only does it on a subsample of sequences, so some samples may be absent from final database. Use this if the first option doesn't work.
 
 ```
 kraken2-build --build --db /path_to_database/db_folder --fast-build --threads 10
@@ -149,7 +151,8 @@ I chose to redirect these to a submission script.
 
 ---
 
-# Bracken (re-estimation of abundance) and preparing data for visualisation
+# Bracken 
+Re-estimation of abundance and preparing data for visualisation.
 
 First inside the "kraken2_results" folder, I create a new one where all my bracken outputs will go:
 
